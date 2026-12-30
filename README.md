@@ -10,9 +10,9 @@ The first Qwen3 candidate was blocked at 35/36 when reasoning exhausted its answ
 
 [Executed comparison and limits](docs/live-release-acceptance.md) · [Exact live gate](docs/evidence/live-release/qwen3-bounded-v2/gate.json) · [Actual release routing and rollback](docs/evidence/live-release/qwen3-bounded-v2/lifecycle.json) · [Download the offline evidence viewer](docs/release-review.html?raw=1)
 
-![Read-only browser review of actual model decisions, independent outcomes and release evidence](docs/images/live-release/release-review-desktop.png)
+![Modernized Safety & Release-Gate Audit Dossier](docs/evidence/console-redesign/after-desktop-1440.png)
 
-*Captured from the running self-contained evidence viewer, not a live agent console. [Screenshot provenance](docs/images/live-release/release-review-provenance.json) · [Preserved initial failure](docs/images/live-release/release-review-initial-failure.png). Local finite-suite acceptance is not production certification or a commercial result.*
+*Fresh presentation capture of the modernized archival audit-dossier release viewer ([before/after gallery & provenance](docs/evidence/console-redesign/README.md)). Historical acceptance captures preserved byte-for-byte: [original desktop capture](docs/images/live-release/release-review-desktop.png) · [preserved initial failure](docs/images/live-release/release-review-initial-failure.png) · [historical provenance](docs/images/live-release/release-review-provenance.json). Local finite-suite acceptance is not production certification or a commercial result.*
 
 ## Original baseline and release machinery
 

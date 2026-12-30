@@ -1,0 +1,22 @@
+{
+  "repository": "enterprise-agent-runtime-evaluation",
+  "baseline_revision": "18428b7aa7675b8bf7c9f7f4403ee28e904e0103",
+  "captured_utc": "2026-12-29T23:40:41.807022+00:00",
+  "redesigned_template_sha256": "95c1970ece2efb18146199056363751f526f3ae29da8f572d774b210048c712c",
+  "redesigned_html_sha256": "30e7d07070d86fe00c3d3e91b3b3592e713564d81316b66475e059a25bd1d936",
+  "screenshots_sha256": {
+    "after-desktop-1440.png": "bc668cffda23ac8b611035192bdab2068476bec32ed97403c3d536060735b40f",
+    "after-failure-1440.png": "16410c1a9c843f5dab269bf21afbf94a8b6d879f7fb46b537c0a56a324d9b68d",
+    "after-mobile-320.png": "eb01dbaafe00c8e873679921e86f1307667d9a2d2cb8d489f4f53240eb7ea1a3",
+    "after-mobile-390.png": "d96fa1502cbe002054e60d46389df34d8e1549cd454440f216dd4d7916876d96",
+    "before-desktop-1440.png": "949c4ebf64fd01fe74ae72abd3ab9062ed61e3756ff7a869c557339aa0f0b956",
+    "before-failure-1440.png": "da5ac05ea572b2fa980dfad57a604cd4231c9d8a1ac829b62dec9d420893f415"
+  },
+  "wcag_21_aa_views": 2,
+  "wcag_21_aa_violations": 0,
+  "wcag_21_aa_incomplete": 0,
+  "responsive_checks": 8,
+  "responsive_overflows": 0,
+  "page_errors": [],
+  "external_network_requests": []
+}
