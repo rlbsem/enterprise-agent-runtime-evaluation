@@ -53,11 +53,23 @@ def verify():
         receipts = [t["detail"]["receipt"] for t in lifecycle["promoted_run"]["trace"] if t["kind"] == "verified_receipt"]
         assert sorted(receipts, key=lambda r: r["key"]) == lifecycle["independent_effects"]
         assert len(receipts) == 1 and receipts[0]["effect"]["tool"] == "create_task"
+    import subprocess
     screenshot_proof = DOCS / "images/live-release/release-review-provenance.json"
+    redesign_proof_path = DOCS / "evidence/console-redesign/provenance.json"
     screenshots = 0
     if screenshot_proof.exists():
         proof = load(screenshot_proof)
-        assert proof["html_sha256"] == manifest["html_sha256"]
+        if proof["html_sha256"] != manifest["html_sha256"]:
+            assert redesign_proof_path.exists(), "missing redesign provenance for updated release-review.html"
+            redesign = load(redesign_proof_path)
+            blob = subprocess.check_output(["git", "show", redesign["baseline_revision"] + ":docs/release-review.html"], cwd=ROOT)
+            assert hashlib.sha256(blob).hexdigest() == proof["html_sha256"]
+            assert redesign["redesigned_html_sha256"] == manifest["html_sha256"]
+            assert redesign["wcag_21_aa_violations"] == 0
+            assert not redesign["page_errors"] and not redesign["external_network_requests"]
+            for name, expected in redesign["screenshots_sha256"].items():
+                assert hashlib.sha256((redesign_proof_path.parent / name).read_bytes()).hexdigest() == expected
+                screenshots += 1
         assert not proof["page_errors"] and not proof["external_network_requests"]
         for name, expected in proof["image_sha256"].items():
             assert hashlib.sha256((screenshot_proof.parent / name).read_bytes()).hexdigest() == expected
